@@ -1,8 +1,8 @@
 ﻿// ========== EMPLOYEE DATA ==========
 string employeeName = "Mona Adel";
 decimal basicSalary = 8000m;
-decimal grossSales = 210000m;
-decimal returnedProducts = 6000m;
+decimal grossSales = 0;
+decimal returnedProducts = 0;
 decimal monthlyTarget = 120000m;
 
 // ========== VALIDATION ==========
@@ -60,7 +60,12 @@ if (isValid)
     }
 
     decimal originalCommission = netSales * commissionRate;
-    decimal returnRate = returnedProducts / grossSales * 100;
+    decimal returnRate = 0m;
+
+    if (grossSales > 0)
+    {
+        returnRate = returnedProducts / grossSales * 100;
+    }
 
     decimal commissionDeduction = 0m;
 
