@@ -1,8 +1,8 @@
 ﻿// ========== EMPLOYEE DATA ==========
 string employeeName = "Mona Adel";
 decimal basicSalary = 8000m;
-decimal grossSales = 0;
-decimal returnedProducts = 0;
+decimal grossSales = 21000m;
+decimal returnedProducts = 6000m;
 decimal monthlyTarget = 120000m;
 
 // ========== VALIDATION ==========
@@ -80,7 +80,7 @@ if (isValid)
 
     if (targetAchievement >= 150 && returnRate <= 5)
     {
-        performanceBonus = 2000m;
+        performanceBonus = 3000m;
     }
     decimal finalCompensation = basicSalary + finalCommission + performanceBonus;
 
